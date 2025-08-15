@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Breakfast",
+        "time": "9 am",
+        "status": "completed"
+    },
+    {
+        "name": "Market",
+        "time": "5 pm",
+        "status": "completed"
+    },
+    {
+        "name": "College",
+        "time": "10 am",
+        "status": "completed"
+    },
+    {
+        "name": "Dinner",
+        "time": "8:30 pm",
+        "status": "pending"
+    }
+]
